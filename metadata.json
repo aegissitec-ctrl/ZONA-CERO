@@ -1,0 +1,6 @@
+{
+  "name": "ZONA CERO",
+  "description": "Juego de supervivencia zombi por oleadas en una ciudad postapocalíptica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
